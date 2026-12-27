@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0c1015">
+<title>Contact | The Kingdom Taken | Bradley Hobbs</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg-main:#0c1015;--bg-alt:#151b22;--charcoal:#1d242d;--gold:#d8ae6a;--gold-dark:#b88646;--light:#f3ede4;--soft:#c4c0ba;--border:rgba(255,255,255,.08)}
+body{font-family:Georgia,serif;background:linear-gradient(180deg,#081018,#0c1015);color:var(--light);min-height:100vh}
+.container{max-width:1000px;margin:auto;padding:clamp(42px,7vw,76px) 24px 90px}
+.intro{text-align:center;padding:clamp(32px,6vw,60px);margin-bottom:30px;border-radius:30px;background:linear-gradient(180deg,rgba(29,36,45,.65),rgba(21,27,34,.96));border:1px solid var(--border)}
+.eyebrow{color:var(--gold);font:600 .75rem/1.5 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:clamp(2.3rem,6vw,4rem);letter-spacing:.035em;color:var(--gold);margin-bottom:22px}
+.intro p{max-width:740px;margin:auto;color:var(--soft);font-size:1.06rem;line-height:2}
+.contact-card{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,48px);border-radius:26px;background:var(--charcoal);border:1px solid var(--border);text-align:center;position:relative;overflow:hidden}
+.contact-card:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+h2{font-size:1.65rem;color:var(--gold);margin-bottom:16px}
+.contact-card p{color:var(--soft);line-height:1.9;margin:0 auto 18px;max-width:620px}
+.email{display:inline-block;margin:8px 0 12px;padding:14px 24px;border:1px solid rgba(216,174,106,.65);border-radius:40px;color:var(--light);text-decoration:none;overflow-wrap:anywhere;transition:.25s}
+.email:hover{background:var(--gold);color:#101317}
+.note{font-size:.92rem;color:#a9a49d!important;margin-top:12px!important}
+.signature{margin-top:38px;text-align:center;color:var(--soft);line-height:1.8}
+.signature strong{display:block;color:var(--gold);font-size:1.08rem;font-weight:normal}
+@media(max-width:520px){.container{padding-left:16px;padding-right:16px}.intro,.contact-card{border-radius:22px}.email{max-width:100%;font-size:.95rem}}
+</style>
+</head>
+<body>
+<main class="container">
+<section class="intro">
+<div class="eyebrow">The Kingdom Taken · Reader Correspondence</div>
+<h1>Get in Touch</h1>
+<p>Stories can open conversations that continue long after the final page. Whether you would like to share a reflection, ask a question about <em>The Kingdom Taken</em>, or send a message about Bradley's writing, your correspondence is welcome.</p>
+</section>
+<section class="contact-card" aria-labelledby="contact-heading">
+<h2 id="contact-heading">Contact Bradley Hobbs</h2>
+<p>For reader messages, questions, and author correspondence, please use the email address below. Your message will be directed to Bradley's author inbox.</p>
+<a class="email" href="mailto:authors.page@icloud.com">authors.page@icloud.com</a>
+<p class="note">Please include “The Kingdom Taken” in your subject line when your message concerns this book.</p>
+</section>
+<div class="signature"><strong>Bradley Hobbs</strong>Author</div>
+</main>
+<div id="footer"></div>
+<script>
+fetch("footer.html").then(response=>{if(!response.ok)throw new Error("Footer could not be loaded.");return response.text();}).then(data=>{document.getElementById("footer").innerHTML=data;}).catch(()=>{});
+</script>
+</body>
+</html>
